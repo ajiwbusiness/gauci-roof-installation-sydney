@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://gauci-roof-installation-sydney-sydney.pages.dev/sitemap.xml
